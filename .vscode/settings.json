@@ -1,0 +1,20 @@
+{
+    "java.home": "C:\\Program Files\\Java\\jdk-26",
+    "java.jdt.ls.java.home": "C:\\Program Files\\Java\\jdk-26",
+    "java.project.sourcePaths": [
+        "src"
+    ],
+    "java.project.referencedLibraries": [
+        "c:\\Users\\Fajar\\Documents\\02. President University\\02. Sem 2\\OOP\\SmartStudyAI\\lib\\javafx.fxml.jar",
+        "c:\\Users\\Fajar\\Documents\\02. President University\\02. Sem 2\\OOP\\SmartStudyAI\\lib\\javafx.graphics.jar",
+        "c:\\Users\\Fajar\\Documents\\02. President University\\02. Sem 2\\OOP\\SmartStudyAI\\lib\\javafx-swt.jar",
+        "c:\\Users\\Fajar\\Documents\\02. President University\\02. Sem 2\\OOP\\SmartStudyAI\\lib\\javafx.web.jar",
+        "c:\\Users\\Fajar\\Documents\\02. President University\\02. Sem 2\\OOP\\SmartStudyAI\\lib\\jfx.incubator.richtext.jar",
+        "c:\\Users\\Fajar\\Documents\\02. President University\\02. Sem 2\\OOP\\SmartStudyAI\\lib\\javafx.swing.jar",
+        "c:\\Users\\Fajar\\Documents\\02. President University\\02. Sem 2\\OOP\\SmartStudyAI\\lib\\javafx.controls.jar",
+        "c:\\Users\\Fajar\\Documents\\02. President University\\02. Sem 2\\OOP\\SmartStudyAI\\lib\\jdk.jsobject.jar",
+        "c:\\Users\\Fajar\\Documents\\02. President University\\02. Sem 2\\OOP\\SmartStudyAI\\lib\\javafx.media.jar",
+        "c:\\Users\\Fajar\\Documents\\02. President University\\02. Sem 2\\OOP\\SmartStudyAI\\lib\\javafx.base.jar",
+        "c:\\Users\\Fajar\\Documents\\02. President University\\02. Sem 2\\OOP\\SmartStudyAI\\lib\\jfx.incubator.input.jar"
+    ]
+}

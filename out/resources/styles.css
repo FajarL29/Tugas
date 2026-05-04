@@ -1,0 +1,31 @@
+/* SmartStudy AI - Dark Mode Styles */
+
+.root {
+    -fx-base: #1a1a2e;
+    -fx-background: #0f0f23;
+}
+
+.text-field {
+    -fx-background-color: #2d2d2d;
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #aaaaaa;
+    -fx-border-color: #444444;
+}
+
+.button {
+    -fx-background-radius: 5;
+    -fx-padding: 8 15;
+    -fx-font-weight: bold;
+}
+
+.button:hover {
+    -fx-opacity: 0.9;
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
