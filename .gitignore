@@ -1,0 +1,30 @@
+bin/
+.settings/
+
+# Compiled class files
+*.class
+
+# Compiled build output
+bin/
+out/
+build/
+target/
+
+# Eclipse metadata
+.metadata/
+
+# IntelliJ
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~

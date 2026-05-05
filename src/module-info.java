@@ -9,4 +9,5 @@ module SmartStudyAI {
     exports controllers;
     
     opens controllers to javafx.fxml;
+    opens models to javafx.base;
 }

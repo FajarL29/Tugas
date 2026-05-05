@@ -3,16 +3,10 @@
     "configurations": [
         {
             "type": "java",
-            "name": "Launch SmartStudyAI (Debug)",
+            "name": "Launch SmartStudyAI",
             "request": "launch",
             "mainClass": "app.Main",
-            "cwd": "${workspaceFolder}",
-            "vmArgs": "--module-path \"${workspaceFolder}/lib;${workspaceFolder}/out\" --module SmartStudyAI/app.Main --enable-native-access=javafx.graphics",
-            "preLaunchTask": "compile",
-            "console": "integratedTerminal",
-            "java.debug.settings": {
-                "java.runtimeExecutable": "java"
-            }
+            "vmArgs": "--module-path \"${workspaceFolder}/lib\" --add-modules javafx.controls,javafx.fxml -Djava.library.path=\"C:\\javafx-sdk-26.0.1\\bin\" --enable-native-access=javafx.graphics"
         }
     ]
 }
