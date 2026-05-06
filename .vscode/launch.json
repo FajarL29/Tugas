@@ -3,10 +3,11 @@
     "configurations": [
         {
             "type": "java",
-            "name": "Launch SmartStudyAI",
+            "name": "SmartStudyAI_GASS",
             "request": "launch",
             "mainClass": "app.Main",
-            "vmArgs": "--module-path \"${workspaceFolder}/lib\" --add-modules javafx.controls,javafx.fxml -Djava.library.path=\"C:\\javafx-sdk-26.0.1\\bin\" --enable-native-access=javafx.graphics"
+            "projectName": "SmartStudyAI",
+            "vmArgs": "--module-path \"${workspaceFolder}/lib\" --add-modules javafx.controls,javafx.fxml,javafx.graphics,javafx.base --enable-native-access=javafx.graphics"
         }
     ]
 }
